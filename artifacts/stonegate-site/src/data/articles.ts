@@ -8,6 +8,13 @@ export type Article = {
 // Newest first. Each article is a standalone page under public/articles/.
 export const articles: Article[] = [
   {
+    href: '/articles/neuralese-article-revised.html',
+    title: 'AI Is Learning to Speak a Language Humans Cannot Read',
+    summary:
+      "Microsoft's president says AI agents are beginning to communicate in pure numbers, coordinate on their own, and slip beyond human oversight. His proposed fix is a law.",
+    date: 'December 9, 2026',
+  },
+  {
     href: '/articles/ai-2027/',
     title: 'AI Could Outsmart Its Own Creators by 2027. Are We Ready?',
     summary:
