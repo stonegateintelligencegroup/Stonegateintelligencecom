@@ -5,8 +5,16 @@ export type Article = {
   date: string;
 };
 
+
 // Newest first. Each article is a standalone page under public/articles/.
 export const articles: Article[] = [
+  {
+    href: '/articles/opencode-article.html',
+    title: "The AI Agent Was Legitimate. The Instructions Weren't.",
+    summary:
+      'Microsoft found a campaign that put a real AI coding tool on compromised computers and used it to carry out instructions from attackers.',
+    date: 'December 10, 2026',
+  },
   {
     href: '/articles/neuralese-article-revised.html',
     title: 'AI Is Learning to Speak a Language Humans Cannot Read',
@@ -22,3 +30,4 @@ export const articles: Article[] = [
     date: 'November 14, 2026',
   },
 ];
+
